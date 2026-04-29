@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: ai-banking-postgres
+    environment:
+      POSTGRES_DB: ai_banking
+      POSTGRES_USER: ai_banking
+      POSTGRES_PASSWORD: ai_banking
+    ports:
+      - "5432:5432"
+    volumes:
+      - ai_banking_pgdata:/var/lib/postgresql/data
+
+volumes:
+  ai_banking_pgdata:

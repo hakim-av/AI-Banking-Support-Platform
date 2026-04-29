@@ -1,3 +1,30 @@
 spring:
   application:
     name: AI Banking Support Platform
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ai_banking
+    username: ai_banking
+    password: ai_banking
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.2
+      embedding:
+        options:
+          model: text-embedding-3-small
+
+server:
+  port: 8080
