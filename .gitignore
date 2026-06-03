@@ -35,3 +35,26 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Demo Data ###
+src/main/**/demodata
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Secrets / certificates
+*.pem
+*.key
+*.p12
+*.jks
+
+# Local configs
+application-local.yml
+application-local.yaml
+application-prod.yml
+application-prod.yaml
